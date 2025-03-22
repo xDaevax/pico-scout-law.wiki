@@ -21,3 +21,8 @@
 # v0.10 - Coming Together (2/25)
 
 # v0.11 - Of wires and Math (3/25)
+[TODO]
+
+
+[![Illuminated Enclosue](https://github.com/xDaevax/pico-scout-law/blob/80c3461f005c5afb62693597f60144c25ca54c93/assets/build_progress/illuminated_screens_and_button_sm.jpg)](https://github.com/xDaevax/pico-scout-law/blob/80c3461f005c5afb62693597f60144c25ca54c93/assets/build_progress/illuminated_screens_and_button.jpg)
+[![3v Power Splitter](https://github.com/xDaevax/pico-scout-law/blob/80c3461f005c5afb62693597f60144c25ca54c93/assets/build_progress/3v_power_split_energized_sm.jpg)](https://github.com/xDaevax/pico-scout-law/blob/80c3461f005c5afb62693597f60144c25ca54c93/assets/build_progress/3v_power_split_energized.jpg)

@@ -11,3 +11,13 @@
 # v0.5 - A plan is made (9/24)
 
 # v0.6 - Scope Creep (9/24)
+
+# v0.7 - Downtime (11/24)
+
+# v0.8 - Print all the Things (12/24)
+
+# v0.9 - Prototype Progress (1/25)
+
+# v0.10 - Coming Together (2/25)
+
+# v0.11 - Of wires and Math (3/25)
